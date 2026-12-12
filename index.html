@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <section class="info">
+      <h1>Let's talk ✉️</h1>
+      <p>Have a question, idea or project? Send us a message and we'll reply within 24 hours.</p>
+      <div class="item"><span class="ic">📍</span><span>Lucknow, India</span></div>
+      <div class="item"><span class="ic">📧</span><span>hello@example.com</span></div>
+      <div class="item"><span class="ic">⏰</span><span>Mon – Sat, 10am – 6pm</span></div>
+    </section>
+
+    <form class="form" id="form" novalidate>
+      <div class="field" data-f="name">
+        <label for="name">Name</label>
+        <input id="name" type="text" maxlength="50" />
+        <div class="err"></div>
+      </div>
+      <div class="field" data-f="email">
+        <label for="email">Email</label>
+        <input id="email" type="email" />
+        <div class="err"></div>
+      </div>
+      <div class="field" data-f="topic">
+        <label for="topic">Topic</label>
+        <select id="topic">
+          <option value="">Choose a topic</option>
+          <option>General question</option>
+          <option>Project collaboration</option>
+          <option>Support</option>
+          <option>Feedback</option>
+        </select>
+        <div class="err"></div>
+      </div>
+      <div class="field" data-f="message">
+        <label for="message">Message <span class="count" id="count">0 / 500</span></label>
+        <textarea id="message" maxlength="500"></textarea>
+        <div class="err"></div>
+      </div>
+      <button class="btn" id="submit" type="submit">Send message</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
